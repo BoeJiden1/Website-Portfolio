@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ryle Melecio – Developer, QA Tester & Project Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#top">ryle<b>.</b>dev</a>
+  <div class="navr">
+    <div class="links" id="links"><a href="#why">Why me</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Stack</a><a href="#contact">Contact</a></div>
+    <button id="theme" aria-label="Toggle light and dark theme">🌓</button>
+    <button id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="links">☰</button>
+  </div>
+</nav></div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div class="rv">
+    <div class="me">
+      <div class="avatar" role="button" tabindex="0" aria-label="View profile photo larger"><span class="ini">RM</span><img src="images/profile.jpg" alt="Photo of Ryle Melecio" onerror="this.remove()"></div>
+      <div class="meta">
+        <div class="badge"><i class="dot"></i> Open to internships</div>
+        <a class="where" href="https://www.google.com/maps/search/?api=1&query=Talisay+City,+Cebu" target="_blank" rel="noopener" aria-label="Open Talisay City, Cebu in Google Maps"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg><span>Talisay City, Cebu</span></a>
+      </div>
+    </div>
+    <h1>Ryle Melecio<span>builds systems and tests them.</span></h1>
+    <p>I’m an IT student who enjoys building systems and testing them. I’ve worked on web and desktop projects, led a few student teams, and I’m currently learning on the job as a software tester.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+  <div class="rv">
+    <div class="ticket" id="ticket">
+      <div class="top"><span>BUG-1521</span><span>Priority: High</span></div>
+      <h3>Internship applicant not yet reviewed</h3>
+      <dl>
+        <dt>Status</dt><dd><span class="status" id="st">Open</span></dd>
+        <dt>Reporter</dt><dd>Your hiring team</dd>
+        <dt>Steps</dt><dd>Open Ryle’s portfolio → look through the projects</dd>
+        <dt>Expected</dt><dd>A short chat to see if we’re a fit</dd>
+        <dt>Actual</dt><dd id="act">Still scrolling</dd>
+      </dl>
+      <button class="btn primary" id="fix">Mark as fixed</button>
+    </div>
+  </div>
+</div></section>
+
+<section id="why"><div class="wrap">
+  <h2 class="rv">What I can offer</h2>
+  <p class="lede rv">A mix of building, testing and team coordination, with links so you can check the work yourself.</p>
+  <div class="proof">
+    <div class="card rv"><div class="big">89.2%+</div><h3>An AI project I led</h3><p>Managed LungSight AI, a chest X-ray triage app that reached 89.2%+ sensitivity in our testing.</p></div>
+    <div class="card rv"><div class="big">6</div><h3>Projects with public code</h3><p>ERP, booking, biometrics, AI and desktop apps built with Django, Laravel, ASP.NET and PyQt.</p></div>
+    <div class="card rv"><div class="big">QA</div><h3>Hands-on QA experience</h3><p>Testing a money app at Kronos: bug reports, security checks and regression runs.</p></div>
+    <div class="card rv"><div class="big">PM</div><h3>Team coordination</h3><p>Coordinated student projects from planning to delivery and wrote the documentation.</p></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2 class="rv">Projects</h2>
+  <p class="lede rv">A few of the systems I built or led, from AI and ERP to booking and biometrics. Each one links to its source code, and some have a live demo.</p>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2 class="rv">Experience</h2>
+  <p class="lede rv">Testing, sales, content and data work. Each one taught me something about communication, accuracy and deadlines.</p>
+  <div class="tl">
+    <div class="job now rv"><time>June 2026 – Present</time><h3>Software Tester, Kronos</h3><ul><li>Test a money app for gig workers across sending, receiving, transfer status and 1099 tools</li><li>Report security vulnerabilities and write bugs with repro steps, expected vs. actual results and screenshots</li><li>Retest fixes and run regression checks</li></ul></div>
+    <div class="job now rv"><time>2026 – Present</time><h3>Car Sales Agent</h3><ul><li>Handle inquiries, appointments, sales documents and client records</li></ul></div>
+    <div class="job now rv"><time>2026 – Present</time><h3>YouTube Automation</h3><ul><li>Research content, edit videos and optimize titles, descriptions and keywords for SEO</li></ul></div>
+    <div class="job rv"><time>Jan 2025 – Jun 2025</time><h3>Freelance Data Entry Assistant</h3><ul><li>Kept spreadsheets and files accurate, organized and on deadline</li></ul></div>
+    <div class="job rv"><time>Jul 2024 – Nov 2024</time><h3>Subtitle Editor, IYUNO</h3><ul><li>Reviewed subtitles for accuracy, timing and consistency</li></ul></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2 class="rv">What I work with</h2><p class="lede rv">The tools I use most, grouped by what they’re for. Education: BS Information Technology, Cebu Technological University.</p>
+  <div class="st-grid" id="stack"></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2 class="rv">Let’s get in touch.</h2>
+  <p class="lede rv">I’m looking for an internship where I can contribute, learn from a real team and keep improving. Based in Talisay City, Cebu, and open to remote work.</p>
+  <div class="cta rv">
+    <a class="btn primary" id="mail" href="mailto:rylemelecio7894@gmail.com">rylemelecio7894@gmail.com</a>
+    <a class="btn" href="https://github.com/BoeJiden1" target="_blank" rel="noopener"><svg viewBox='0 0 24 24'><circle cx='12' cy='12' r='11' fill='#4a5568'/><path d='M6.5 12c0-3.2 2-4.6 5.5-4.6s5.500 1.400 5.500 4.600c0 2.800-2.200 4.200-5.500 4.200S6.500 14.800 6.500 12z' fill='#fff'/><path d='M7 6.500l2.600 2M17 6.500l-2.600 2' stroke='#fff' stroke-width='2' stroke-linecap='round'/></svg>GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/ryle-melecio-722b79450/" target="_blank" rel="noopener"><svg viewBox='0 0 24 24'><rect width='24' height='24' rx='5' fill='#0a66c2'/><text x='12' y='17.500' text-anchor='middle' font-size='13' font-weight='700' fill='#fff' font-family='Arial'>in</text></svg>LinkedIn</a>
+    <a class="btn" href="https://www.facebook.com/Skycraper21" target="_blank" rel="noopener"><svg viewBox='0 0 24 24'><rect width='24' height='24' rx='5' fill='#1877f2'/><text x='13' y='21' text-anchor='middle' font-size='20' font-weight='700' fill='#fff' font-family='Arial'>f</text></svg>Facebook</a>
+    <a class="btn" href="tel:+639942715118">+63 994 271 5118</a>
+  </div>
+</div></section>
+</main>
+<footer><p style="margin:0 0 .6rem"><a href="https://github.com/BoeJiden1" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ryle-melecio-722b79450/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/Skycraper21" target="_blank" rel="noopener">Facebook</a></p>© 2026 Ryle Melecio. Built by hand with HTML, CSS and JavaScript.</footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Profile photo preview"><button class="lb-x" aria-label="Close preview">✕</button><img alt="Ryle Melecio"></div>
+<div id="toast" role="status"></div>
+
+<script src="background.js"></script>
+<script src="script.js"></script>
+<script src="bam.js"></script>
+<script src="github.js"></script>
+</body>
+</html>
