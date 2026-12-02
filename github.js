@@ -24,7 +24,15 @@ function card(r){
  if(/^https?:\/\//i.test(r.homepage||''))links.append(link(r.homepage,'Live demo'));
  links.append(link(r.html_url,'Source code'));
  body.append(el('span','role','GitHub repository'),el('h3','',r.name.replace(/[-_]+/g,' ').trim()),el('p','',r.description||'No description yet.'),meta(r),links);
- a.append(el('div','shot',r.name),body);
+ // screenshot: put images/<repo-name>.png (or .jpg) in your images folder, e.g. images/Website-Portfolio.png
+ const shot=el('div','shot',r.name);
+ const img=document.createElement('img');
+ img.alt=r.name+' screenshot';img.loading='lazy';
+ let tries=['png','jpg','webp'];
+ const next=()=>{const ext=tries.shift();if(!ext){img.remove();return}img.src=`images/${r.name}.${ext}`};
+ img.onerror=next;next();
+ shot.append(img);
+ a.append(shot,body);
  a.addEventListener('mousemove',e=>{const b=a.getBoundingClientRect();a.style.setProperty('--mx',(e.clientX-b.left)+'px');a.style.setProperty('--my',(e.clientY-b.top)+'px')});
  return a;
 }
