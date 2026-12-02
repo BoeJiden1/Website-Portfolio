@@ -34,7 +34,8 @@ No build tools or installs are needed.
 ## iv. Live Deployed Website
 
 **https://boejiden1.github.io/Website-Portfolio/**
-**ryle-melecio.vercel.app**
+
+**https://ryle-melecio.vercel.app**
 
 Source code: https://github.com/BoeJiden1/Website-Portfolio
 
